@@ -1,0 +1,17 @@
+{
+  "name": "projeto-unico-graficos",
+  "version": "1.0.0",
+  "description": "Projeto único (Express + React) - arquitetura limpa - opção A (Express serve build do React)",
+  "main": "src/infra/servidor.js",
+  "scripts": {
+    "start": "node src/infra/servidor.js",
+    "dev": "nodemon src/infra/servidor.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  }
+}
